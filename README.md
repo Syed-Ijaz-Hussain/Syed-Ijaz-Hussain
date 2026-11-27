@@ -27,7 +27,7 @@ My work focuses on developing practical cybersecurity projects, investigating di
 |---|---|
 | [SecureBox-Ai](https://github.com/Syed-Ijaz-Hussain/SecureBox-Ai) | AI-assisted file security and threat-analysis project |
 | [Cybersecurity Portfolio](https://github.com/Syed-Ijaz-Hussain/cybersecurity-portfolio) | Collection of cybersecurity learning, labs, and research documentation |
-| [Digital Evidence Framework](https://github.com/Syed-Ijaz-Hussain/BS-CyberSecurity-6th-Semester) | Academic cybersecurity laboratory work and documentation |
+| [BS Cyber Security — 6th Semester Labs](https://github.com/Syed-Ijaz-Hussain/BS-CyberSecurity-6th-Semester) | Academic cybersecurity laboratory work and documentation |
 
 ## Tools & Technologies
 
